@@ -1,0 +1,50 @@
+[
+  {
+    "id": "vid_solar_system",
+    "title": "Exploring the Solar System",
+    "subject": "Science",
+    "durationMinutes": 6,
+    "ageGroup": "7-11",
+    "summary": "Meet the Sun and the eight planets orbiting around it, from rocky Mercury to icy Neptune.",
+    "keyFacts": [
+      "The Sun accounts for 99.86% of the mass in our Solar System.",
+      "Jupiter is the largest planet and has a giant storm called the Great Red Spot.",
+      "Earth takes 365.25 days to complete one orbit around the Sun."
+    ],
+    "quizQuestion": "Which planet is closest to the Sun?",
+    "quizOptions": ["Venus", "Mercury", "Mars"],
+    "quizAnswerIndex": 1
+  },
+  {
+    "id": "vid_fractions",
+    "title": "Pizza Fractions Made Easy",
+    "subject": "Mathematics",
+    "durationMinutes": 5,
+    "ageGroup": "6-10",
+    "summary": "Learn halves, quarters, and thirds by slicing a pizza into equal shares.",
+    "keyFacts": [
+      "The top number (numerator) counts how many equal slices you have.",
+      "The bottom number (denominator) shows how many slices make one whole pizza.",
+      "2/4 of a pizza is the exact same amount as 1/2."
+    ],
+    "quizQuestion": "If you cut a pie into 4 equal slices and eat 1, what fraction did you eat?",
+    "quizOptions": ["1/4", "1/2", "3/4"],
+    "quizAnswerIndex": 0
+  },
+  {
+    "id": "vid_water_cycle",
+    "title": "Journey of a Raindrop",
+    "subject": "Geography",
+    "durationMinutes": 4,
+    "ageGroup": "6-10",
+    "summary": "Follow a drop of water through evaporation, condensation, precipitation, and collection.",
+    "keyFacts": [
+      "Sunlight warms oceans and lakes, turning liquid water into vapor (evaporation).",
+      "Cooling vapor high in the sky forms clouds (condensation).",
+      "Rain, snow, and hail fall back to Earth (precipitation)."
+    ],
+    "quizQuestion": "What process turns water vapor in the sky into clouds?",
+    "quizOptions": ["Evaporation", "Condensation", "Erosion"],
+    "quizAnswerIndex": 1
+  }
+]

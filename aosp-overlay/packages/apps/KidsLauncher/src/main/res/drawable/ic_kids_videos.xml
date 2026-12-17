@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Original KidVeo Play-Buddy TV glyph -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M17.5,8.5 L22.5,13.5 M30.5,8.5 L25.5,13.5"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.6" />
+    <path
+        android:fillColor="#FFFFE066"
+        android:pathData="M17,8 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0" />
+    <path
+        android:fillColor="#FF7EE8C7"
+        android:pathData="M31,8 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M10.5,13.5 h27 a6.5,6.5 0 0 1 6.5,6.5 v12 a6.5,6.5 0 0 1 -6.5,6.5 h-27 a6.5,6.5 0 0 1 -6.5,-6.5 v-12 a6.5,6.5 0 0 1 6.5,-6.5 z" />
+    <path
+        android:fillColor="#FFFF6B6B"
+        android:pathData="M20.2,19.8 C20.2,18.9 21.2,18.4 22,18.9 L31.2,24.4 C32,24.9 32,26.1 31.2,26.6 L22,32.1 C21.2,32.6 20.2,32.1 20.2,31.2 Z" />
+    <path
+        android:fillColor="#FFFFD15C"
+        android:pathData="M36.5,16.5 L37.4,18.4 L39.3,19.3 L37.4,20.2 L36.5,22.1 L35.6,20.2 L33.7,19.3 L35.6,18.4 Z" />
+</vector>

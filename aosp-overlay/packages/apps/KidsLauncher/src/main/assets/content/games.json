@@ -1,0 +1,26 @@
+[
+  {
+    "id": "game_math_sprint",
+    "title": "Math Rocket Sprint",
+    "category": "Maths",
+    "difficulty": "Easy",
+    "description": "Solve addition, subtraction, and multiplication puzzles to fuel your rocket.",
+    "mode": "MATH_QUIZ"
+  },
+  {
+    "id": "game_memory_match",
+    "title": "Animal Memory Flip",
+    "category": "Memory",
+    "difficulty": "Medium",
+    "description": "Find all matching pairs of emoji animals in as few flips as possible.",
+    "mode": "MEMORY_MATCH"
+  },
+  {
+    "id": "game_pattern_logic",
+    "title": "Number Pattern Detective",
+    "category": "Logic",
+    "difficulty": "Medium",
+    "description": "Spot the hidden rule and pick the next number in each sequence.",
+    "mode": "LOGIC_PATTERN"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "book_clever_owl",
+    "title": "The Curious Little Owl",
+    "author": "Kids OS Curriculum Team",
+    "category": "Story",
+    "readingMinutes": 4,
+    "pages": [
+      "Once upon a time in Whispering Woods, a young owl named Pip loved asking 'Why?' about everything he saw.",
+      "Every evening, Pip counted the stars and sketched constellations on birch bark with charcoal.",
+      "One cloudy night, Pip realized the stars were still shining above the clouds—even when hidden from sight. Curiosity helps us see what is beyond the clouds."
+    ]
+  },
+  {
+    "id": "book_seed_sprout",
+    "title": "How a Tiny Seed Grows",
+    "author": "School Science Reader",
+    "category": "Science",
+    "readingMinutes": 3,
+    "pages": [
+      "Inside every bean seed sleeps a tiny baby plant called an embryo, surrounded by stored food.",
+      "When warm soil and water soften the seed coat, the root pushes downward to drink minerals.",
+      "Soon a green shoot reaches toward sunlight and unfolds leaves to make its own food through photosynthesis."
+    ]
+  },
+  {
+    "id": "book_kind_coding",
+    "title": "Step-by-Step Like a Robot",
+    "author": "Digital Literacy Series",
+    "category": "School Resource",
+    "readingMinutes": 4,
+    "pages": [
+      "Computers follow instructions one clear step at a time. A list of ordered steps is called an algorithm.",
+      "When you brush your teeth—wet brush, add paste, brush circles, rinse—you are running a daily algorithm!",
+      "If a step is out of order, we debug the plan and fix it until everything works smoothly."
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Original Star-Buddy Mascot -->
+    <path
+        android:fillColor="#FFFFD15C"
+        android:pathData="M32,4 L39.5,20.5 L57.5,22.8 L44.2,35.2 L47.8,53 L32,44.2 L16.2,53 L19.8,35.2 L6.5,22.8 L24.5,20.5 Z" />
+    <!-- Rosy cheeks -->
+    <path
+        android:fillColor="#FFFF9494"
+        android:pathData="M21,36 a3,2.2 0 1,0 6,0 a3,2.2 0 1,0 -6,0" />
+    <path
+        android:fillColor="#FFFF9494"
+        android:pathData="M37,36 a3,2.2 0 1,0 6,0 a3,2.2 0 1,0 -6,0" />
+    <!-- Friendly eyes -->
+    <path
+        android:fillColor="#FF1B2432"
+        android:pathData="M24,29 a2.5,2.8 0 1,0 5,0 a2.5,2.8 0 1,0 -5,0" />
+    <path
+        android:fillColor="#FF1B2432"
+        android:pathData="M35,29 a2.5,2.8 0 1,0 5,0 a2.5,2.8 0 1,0 -5,0" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M25.5,28 a0.9,0.9 0 1,0 1.8,0 a0.9,0.9 0 1,0 -1.8,0" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M36.5,28 a0.9,0.9 0 1,0 1.8,0 a0.9,0.9 0 1,0 -1.8,0" />
+    <!-- Happy smile -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M27,36.5 Q32,41.5 37,36.5"
+        android:strokeColor="#FF1B2432"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.4" />
+</vector>

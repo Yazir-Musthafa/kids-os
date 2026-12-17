@@ -1,0 +1,54 @@
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+android_app {
+    name: "KidVeo",
+    srcs: ["src/main/java/**/*.kt"],
+    resource_dirs: ["src/main/res"],
+    asset_dirs: ["src/main/assets"],
+    manifest: "src/main/AndroidManifest.xml",
+
+    platform_apis: true,
+    certificate: "platform",
+    privileged: true,
+
+    required: [
+        "privapp-permissions-com.kidsos.kidveo.xml",
+    ],
+
+    static_libs: [
+        "androidx.core_core-ktx",
+        "androidx.activity_activity-compose",
+        "androidx.compose.material3_material3",
+        "androidx.compose.material_material-icons-extended",
+        "androidx.compose.ui_ui",
+        "androidx.compose.ui_ui-tooling-preview",
+        "androidx.lifecycle_lifecycle-viewmodel-compose",
+        "androidx.media3_media3-exoplayer",
+        "androidx.media3_media3-ui",
+        "coil-kt-compose",
+        "kotlinx-coroutines-android",
+    ],
+
+    optimize: {
+        enabled: false,
+    },
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-com.kidsos.kidveo.xml",
+    src: "privapp-permissions-com.kidsos.kidveo.xml",
+    sub_dir: "permissions",
+}
+
+java_test_host {
+    name: "KidVeoUnitTests",
+    srcs: [
+        "src/main/java/com/kidsos/kidveo/domain/**/*.kt",
+        "src/test/java/**/*.kt",
+    ],
+    static_libs: [
+        "junit",
+    ],
+}

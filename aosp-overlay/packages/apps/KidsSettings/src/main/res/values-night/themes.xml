@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KidsSettings" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:fontFamily">@font/nunito</item>
+        <item name="fontFamily">@font/nunito</item>
+        <item name="colorPrimary">@color/kids_dark_primary</item>
+        <item name="colorOnPrimary">@color/kids_dark_on_primary</item>
+        <item name="colorPrimaryContainer">@color/kids_dark_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/kids_dark_on_primary_container</item>
+        <item name="colorSecondary">@color/kids_dark_secondary</item>
+        <item name="colorOnSecondary">@color/kids_dark_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/kids_dark_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/kids_dark_on_secondary_container</item>
+        <item name="colorTertiary">@color/kids_dark_tertiary</item>
+        <item name="colorOnTertiary">@color/kids_dark_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/kids_dark_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/kids_dark_on_tertiary_container</item>
+        <item name="colorError">@color/kids_dark_error</item>
+        <item name="colorOnError">@color/kids_dark_on_error</item>
+        <item name="colorErrorContainer">@color/kids_dark_error_container</item>
+        <item name="colorOnErrorContainer">@color/kids_dark_on_error_container</item>
+        <item name="android:colorBackground">@color/kids_dark_bg</item>
+        <item name="colorSurface">@color/kids_dark_bg</item>
+        <item name="colorSurfaceContainerLow">@color/kids_dark_surface_low</item>
+        <item name="colorSurfaceContainer">@color/kids_dark_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/kids_dark_surface_high</item>
+        <item name="colorOnSurface">@color/kids_dark_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/kids_dark_on_surface_variant</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/ShapeAppearance.KidsSettings.Card</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

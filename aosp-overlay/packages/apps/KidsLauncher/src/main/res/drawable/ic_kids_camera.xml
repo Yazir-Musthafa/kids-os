@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Hand-drawn rounded kids camera -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M17,12 h14 l2.5,4 h4.5 a4,4 0 0 1 4,4 v15 a4,4 0 0 1 -4,4 H10 a4,4 0 0 1 -4,-4 V20 a4,4 0 0 1 4,-4 h4.5 Z" />
+    <path
+        android:fillColor="#FF2B9AF3"
+        android:pathData="M17,27 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M21,27 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <path
+        android:fillColor="#FFF7B731"
+        android:pathData="M34,20.5 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+</vector>

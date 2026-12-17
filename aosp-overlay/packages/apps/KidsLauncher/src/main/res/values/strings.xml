@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kids UI Launcher</string>
+    <string name="kids_os_header">Kids OS</string>
+    <string name="kids_os_subtitle">Safe Learning Space</string>
+    <string name="weather_placeholder">22°C Sunny</string>
+    <string name="search_apps_hint">Search apps &amp; learning</string>
+    <string name="recent_apps_title">Recent apps</string>
+
+    <string name="tile_videos">Videos</string>
+    <string name="tile_videos_desc">Curated learning</string>
+    <string name="tile_games">Games</string>
+    <string name="tile_games_desc">Maths, logic &amp; memory</string>
+    <string name="tile_library">Library</string>
+    <string name="tile_library_desc">Stories &amp; books</string>
+    <string name="tile_tasks">My Tasks</string>
+    <string name="tile_tasks_desc">School assignments</string>
+
+    <string name="parent_button">Parent</string>
+    <string name="teacher_button">Teacher</string>
+    <string name="parent_panel_title">Parent controls</string>
+    <string name="teacher_portal_title">Teacher portal</string>
+    <string name="device_admin_description">Enforces child-safe kiosk mode, approved apps, and screen-time limits.</string>
+
+    <string name="time_up_title">Time\'s up</string>
+    <string name="time_up_message">You\'ve reached today\'s screen-time limit. Hand the device to a parent to continue.</string>
+    <string name="parent_unlock_button">Unlock with Parent PIN</string>
+
+    <string name="overdue_banner_title">Overdue task lock active</string>
+    <string name="overdue_banner_body">Some apps are paused until your overdue assignment is accepted. Learning tiles stay available.</string>
+    <string name="app_locked_message">This app is locked because an assignment is overdue and waiting for teacher acceptance. Open My Tasks to finish your work.</string>
+    <string name="settings_blocked_message">Settings is restricted in child mode. Ask a parent to unlock from Parent controls.</string>
+    <string name="category_disabled_message">This category has been paused by a parent.</string>
+</resources>

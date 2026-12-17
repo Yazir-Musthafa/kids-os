@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Hand-drawn playful game controller -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M14,16 h20 a9,9 0 0 1 8.6,11.6 l-1.2,4.2 a4.5,4.5 0 0 1 -7.6,1.8 L30,29.5 H18 l-3.8,4.1 a4.5,4.5 0 0 1 -7.6,-1.8 l-1.2,-4.2 A9,9 0 0 1 14,16 z" />
+    <path
+        android:fillColor="#FF2B9AF3"
+        android:pathData="M15,20 v6 M12,23 h6"
+        android:strokeColor="#FF2B9AF3"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.6" />
+    <path
+        android:fillColor="#FFFF6B6B"
+        android:pathData="M31.5,20.5 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <path
+        android:fillColor="#FF2EB88A"
+        android:pathData="M28,24 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+</vector>

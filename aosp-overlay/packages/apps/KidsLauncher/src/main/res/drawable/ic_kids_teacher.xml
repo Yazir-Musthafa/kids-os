@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Hand-drawn teacher cap & tassel -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M24,11 L42,19 L24,27 L6,19 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M14,24 V32 C14,35 18.5,37.5 24,37.5 C29.5,37.5 34,35 34,32 V24 L24,28.5 Z" />
+    <path
+        android:fillColor="#FFF7B731"
+        android:pathData="M39,20 V33"
+        android:strokeColor="#FFF7B731"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+</vector>

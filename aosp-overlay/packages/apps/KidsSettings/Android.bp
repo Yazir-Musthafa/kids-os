@@ -1,0 +1,40 @@
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+android_app {
+    name: "KidsSettings",
+    srcs: ["src/main/java/**/*.kt"],
+    resource_dirs: ["src/main/res"],
+    manifest: "src/main/AndroidManifest.xml",
+
+    platform_apis: true,
+    certificate: "platform",
+    privileged: true,
+
+    required: [
+        "privapp-permissions-com.kidsos.settings.xml",
+    ],
+
+    static_libs: [
+        "androidx.core_core-ktx",
+        "androidx.appcompat_appcompat",
+        "androidx.activity_activity-ktx",
+        "androidx.dynamicanimation_dynamicanimation",
+        "com.google.android.material_material",
+    ],
+
+    optimize: {
+        enabled: false,
+    },
+
+    dex_preopt: {
+        enabled: true,
+    },
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-com.kidsos.settings.xml",
+    src: "privapp-permissions-com.kidsos.settings.xml",
+    sub_dir: "permissions",
+}

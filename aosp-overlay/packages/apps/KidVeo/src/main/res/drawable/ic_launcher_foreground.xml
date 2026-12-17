@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Original KidVeo Play-Buddy TV icon -->
+    <!-- Cute V-antennas -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M41,25 L51,35 M67,25 L57,35"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.2" />
+    <!-- Sunny antenna tips -->
+    <path
+        android:fillColor="#FFFFD15C"
+        android:pathData="M40,24 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path
+        android:fillColor="#FF5ED6AC"
+        android:pathData="M68,24 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+
+    <!-- Soft drop shadow under TV body -->
+    <path
+        android:fillColor="#260A1931"
+        android:pathData="M29,38 h50 a14,14 0 0 1 14,14 v20 a14,14 0 0 1 -14,14 h-50 a14,14 0 0 1 -14,-14 v-20 a14,14 0 0 1 14,-14 z" />
+
+    <!-- Crisp white rounded TV screen -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M29,35 h50 a14,14 0 0 1 14,14 v20 a14,14 0 0 1 -14,14 h-50 a14,14 0 0 1 -14,-14 v-20 a14,14 0 0 1 14,-14 z" />
+
+    <!-- Playful coral-to-orange play triangle -->
+    <path android:pathData="M46,47.5 C46,45.8 47.9,44.8 49.4,45.7 L67.4,56.2 C68.9,57.1 68.9,59.3 67.4,60.2 L49.4,70.7 C47.9,71.6 46,70.6 46,68.9 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="46"
+                android:startY="46"
+                android:endX="68"
+                android:endY="71"
+                android:type="linear">
+                <item android:offset="0" android:color="#FFFF6B6B" />
+                <item android:offset="1" android:color="#FFF7B731" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Cheerful 4-point star sparkle -->
+    <path
+        android:fillColor="#FFFFD15C"
+        android:pathData="M78,41 L79.8,44.8 L83.6,46.6 L79.8,48.4 L78,52.2 L76.2,48.4 L72.4,46.6 L76.2,44.8 Z" />
+</vector>

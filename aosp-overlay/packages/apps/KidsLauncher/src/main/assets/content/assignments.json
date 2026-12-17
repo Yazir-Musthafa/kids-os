@@ -1,0 +1,22 @@
+[
+  {
+    "id": "task_math_fractions",
+    "title": "Fractions Practice Sheet",
+    "description": "Read the Pizza Fractions lesson in Videos and write 3 examples of equivalent fractions.",
+    "subject": "Mathematics",
+    "offsetHoursFromNow": 48,
+    "status": "PENDING",
+    "studentNote": "",
+    "teacherFeedback": ""
+  },
+  {
+    "id": "task_science_seed",
+    "title": "Plant Growth Summary",
+    "description": "Read 'How a Tiny Seed Grows' in Library and explain the 3 stages of germination.",
+    "subject": "Science",
+    "offsetHoursFromNow": 72,
+    "status": "PENDING",
+    "studentNote": "",
+    "teacherFeedback": ""
+  }
+]

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Hand-drawn rounded calculator -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M13,8 h22 a4,4 0 0 1 4,4 v24 a4,4 0 0 1 -4,4 h-22 a4,4 0 0 1 -4,-4 v-24 a4,4 0 0 1 4,-4 z" />
+    <path
+        android:fillColor="#FFD4EEFF"
+        android:pathData="M14,13 h20 a2,2 0 0 1 2,2 v5 a2,2 0 0 1 -2,2 h-20 a2,2 0 0 1 -2,-2 v-5 a2,2 0 0 1 2,-2 z" />
+    <path
+        android:fillColor="#FF2B9AF3"
+        android:pathData="M14,26 h5 v4 h-5 z M21.5,26 h5 v4 h-5 z M14,32 h5 v4 h-5 z M21.5,32 h5 v4 h-5 z" />
+    <path
+        android:fillColor="#FFFF6B6B"
+        android:pathData="M29,26 h5 v10 h-5 z" />
+</vector>

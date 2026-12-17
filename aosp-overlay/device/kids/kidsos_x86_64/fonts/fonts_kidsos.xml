@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<familyset version="23">
+    <family name="fredoka">
+        <font weight="400" style="normal">Fredoka-Display.ttf</font>
+        <font weight="700" style="normal">Fredoka-Display.ttf</font>
+    </family>
+    <family name="nunito">
+        <font weight="400" style="normal">Nunito-Regular.ttf</font>
+        <font weight="700" style="normal">Nunito-Regular.ttf</font>
+    </family>
+</familyset>

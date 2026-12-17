@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_clockFontFamily" translatable="false">fredoka</string>
+    <string name="kg_enter_confirm_pin_hint" translatable="false">Kids OS • Ready to learn</string>
+</resources>

@@ -1,0 +1,214 @@
+[
+  {
+    "id": "kv_solar",
+    "title": "Exploring the Solar System: Meet All 8 Planets",
+    "channelName": "Sky Science Kids",
+    "channelBadge": "SS",
+    "channelColor": "#2B9AF3",
+    "category": "Science",
+    "durationLabel": "0:06",
+    "viewsLabel": "1.2K watches \u2022 Learning Pick",
+    "description": "Fly past the Sun, rocky Mercury, bright Venus, home Earth, red Mars, and giant Jupiter in this offline science clip.",
+    "thumbnailAsset": "thumbs/thumb_solar.png",
+    "rawResName": "vid_solar_system",
+    "isShort": false,
+    "captions": [
+      "Welcome aboard! Today we visit the Sun and eight planets.",
+      "Mercury orbits fastest, while Jupiter is the largest planet!"
+    ]
+  },
+  {
+    "id": "kv_fractions",
+    "title": "Pizza Fractions Made Easy \u2014 Halves & Quarters",
+    "channelName": "Number Buddies",
+    "channelBadge": "NB",
+    "channelColor": "#FF6B6B",
+    "category": "Learn",
+    "durationLabel": "0:06",
+    "viewsLabel": "980 watches \u2022 Math Helper",
+    "description": "Slice a giant sunny pizza into equal halves, thirds, and quarters to understand numerators and denominators.",
+    "thumbnailAsset": "thumbs/thumb_fractions.png",
+    "rawResName": "vid_pizza_fractions",
+    "isShort": false,
+    "captions": [
+      "Cut one whole pizza into four equal slices.",
+      "Two quarters make one half!"
+    ]
+  },
+  {
+    "id": "kv_water",
+    "title": "Journey of a Raindrop: Clouds to Rivers",
+    "channelName": "Earth Explorers",
+    "channelBadge": "EE",
+    "channelColor": "#2EB88A",
+    "category": "Science",
+    "durationLabel": "0:06",
+    "viewsLabel": "840 watches \u2022 Nature",
+    "description": "Follow a cheerful raindrop through evaporation, fluffy cloud condensation, and gentle rainfall.",
+    "thumbnailAsset": "thumbs/thumb_water.png",
+    "rawResName": "vid_water_cycle",
+    "isShort": false,
+    "captions": [
+      "Warm sunshine lifts water vapor into the sky.",
+      "Cooling vapor forms fluffy clouds!"
+    ]
+  },
+  {
+    "id": "kv_alphabet",
+    "title": "Sunny Morning Alphabet & Phonics Sing-Along",
+    "channelName": "Melody Meadow",
+    "channelBadge": "MM",
+    "channelColor": "#9B7BFF",
+    "category": "Songs",
+    "durationLabel": "0:06",
+    "viewsLabel": "2.4K watches \u2022 Music",
+    "description": "Clap along with friendly phonics sounds and playful letter rhythms for early readers.",
+    "thumbnailAsset": "thumbs/thumb_alphabet.png",
+    "rawResName": "vid_pizza_fractions",
+    "isShort": false,
+    "captions": [
+      "A is for Apple, B is for Bear!",
+      "Sing every letter loud and clear!"
+    ]
+  },
+  {
+    "id": "kv_owl",
+    "title": "The Curious Little Owl and the Hidden Stars",
+    "channelName": "Storybook Corner",
+    "channelBadge": "SC",
+    "channelColor": "#F7B731",
+    "category": "Stories",
+    "durationLabel": "0:06",
+    "viewsLabel": "1.5K watches \u2022 Bedtime Story",
+    "description": "Pip the Owl learns that stars keep shining even above cloudy skies.",
+    "thumbnailAsset": "thumbs/thumb_owl.png",
+    "rawResName": "vid_solar_system",
+    "isShort": false,
+    "captions": [
+      "Pip looked past the clouds and smiled.",
+      "Curiosity lights up every night!"
+    ]
+  },
+  {
+    "id": "kv_origami",
+    "title": "Fold an Origami Paper Rocket in 5 Easy Steps",
+    "channelName": "Crafty Hands",
+    "channelBadge": "CH",
+    "channelColor": "#5CD6E5",
+    "category": "Art",
+    "durationLabel": "0:06",
+    "viewsLabel": "760 watches \u2022 Creative",
+    "description": "Grab colorful paper and fold crisp triangles to build your own rocket ship.",
+    "thumbnailAsset": "thumbs/thumb_paper_craft.png",
+    "rawResName": "vid_water_cycle",
+    "isShort": false,
+    "captions": [
+      "Fold both corners cleanly toward the center line.",
+      "Ready for paper rocket liftoff!"
+    ]
+  },
+  {
+    "id": "kv_dolphins",
+    "title": "Meet Playful Dolphins in the Coral Lagoon",
+    "channelName": "Ocean Friends",
+    "channelBadge": "OF",
+    "channelColor": "#2B9AF3",
+    "category": "Animals",
+    "durationLabel": "0:06",
+    "viewsLabel": "1.9K watches \u2022 Wildlife",
+    "description": "Discover how dolphins communicate with gentle clicks and whistles under the waves.",
+    "thumbnailAsset": "thumbs/thumb_dolphins.png",
+    "rawResName": "vid_water_cycle",
+    "isShort": false,
+    "captions": [
+      "Dolphins live and play in friendly family pods.",
+      "They breathe air at the ocean surface!"
+    ]
+  },
+  {
+    "id": "kv_coding",
+    "title": "Think Like a Robot: Fun Step-by-Step Algorithms",
+    "channelName": "Kids Code Club",
+    "channelBadge": "KC",
+    "channelColor": "#2EB88A",
+    "category": "Learn",
+    "durationLabel": "0:06",
+    "viewsLabel": "1.1K watches \u2022 Coding",
+    "description": "Learn how ordered instructions help robots solve puzzles cleanly.",
+    "thumbnailAsset": "thumbs/thumb_coding.png",
+    "rawResName": "vid_solar_system",
+    "isShort": false,
+    "captions": [
+      "An algorithm is a clear list of steps.",
+      "Step 1, Step 2, Debug & Celebrate!"
+    ]
+  },
+  {
+    "id": "kv_short_stars",
+    "title": "Why Do Stars Twinkle? Quick Science!",
+    "channelName": "Sky Science Kids",
+    "channelBadge": "SS",
+    "channelColor": "#9B7BFF",
+    "category": "Science",
+    "durationLabel": "0:06",
+    "viewsLabel": "3.1K watches",
+    "description": "Starlight bends gently through moving air in Earth's sky!",
+    "thumbnailAsset": "thumbs/short_stars.png",
+    "rawResName": "vid_quick_fun",
+    "isShort": true,
+    "captions": [
+      "Air layers bend starlight so stars twinkle!"
+    ]
+  },
+  {
+    "id": "kv_short_frog",
+    "title": "How Far Can a Tree Frog Jump?",
+    "channelName": "Ocean Friends",
+    "channelBadge": "OF",
+    "channelColor": "#2EB88A",
+    "category": "Animals",
+    "durationLabel": "0:06",
+    "viewsLabel": "2.2K watches",
+    "description": "Tiny tree frogs jump up to 20 times their own length!",
+    "thumbnailAsset": "thumbs/short_frog.png",
+    "rawResName": "vid_quick_fun",
+    "isShort": true,
+    "captions": [
+      "Boing! Twenty times its body length!"
+    ]
+  },
+  {
+    "id": "kv_short_colors",
+    "title": "Blue + Yellow = Minty Green Magic!",
+    "channelName": "Crafty Hands",
+    "channelBadge": "CH",
+    "channelColor": "#FF6B6B",
+    "category": "Art",
+    "durationLabel": "0:06",
+    "viewsLabel": "1.7K watches",
+    "description": "Mix primary colors to unlock bright new paint shades.",
+    "thumbnailAsset": "thumbs/short_colors.png",
+    "rawResName": "vid_quick_fun",
+    "isShort": true,
+    "captions": [
+      "Mix sky blue and sunny yellow for green!"
+    ]
+  },
+  {
+    "id": "kv_short_count",
+    "title": "Clap & Count to 10 Groove",
+    "channelName": "Melody Meadow",
+    "channelBadge": "MM",
+    "channelColor": "#2B9AF3",
+    "category": "Songs",
+    "durationLabel": "0:06",
+    "viewsLabel": "4.0K watches",
+    "description": "Count 1 to 10 in rhythm with musical chimes.",
+    "thumbnailAsset": "thumbs/short_count.png",
+    "rawResName": "vid_quick_fun",
+    "isShort": true,
+    "captions": [
+      "1, 2, 3, 4, 5 \u2014 clap along!"
+    ]
+  }
+]

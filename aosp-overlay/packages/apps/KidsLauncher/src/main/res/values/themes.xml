@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ShapeAppearance.KidsOS.Card" parent="ShapeAppearance.Material3.Corner.ExtraLarge">
+        <item name="cornerSize">32dp</item>
+    </style>
+
+    <style name="ShapeAppearance.KidsOS.Pill" parent="ShapeAppearance.Material3.Corner.Full">
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="TextAppearance.KidsOS.Clock" parent="TextAppearance.Material3.DisplayLarge">
+        <item name="android:fontFamily">@font/fredoka</item>
+        <item name="android:textSize">50sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.KidsOS.Greeting" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:fontFamily">@font/fredoka</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+
+    <style name="Theme.KidsOS" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:fontFamily">@font/nunito</item>
+        <item name="fontFamily">@font/nunito</item>
+        <item name="colorPrimary">@color/kids_light_primary</item>
+        <item name="colorOnPrimary">@color/kids_light_on_primary</item>
+        <item name="colorPrimaryContainer">@color/kids_light_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/kids_light_on_primary_container</item>
+        <item name="colorSecondary">@color/kids_light_secondary</item>
+        <item name="colorOnSecondary">@color/kids_light_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/kids_light_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/kids_light_on_secondary_container</item>
+        <item name="colorTertiary">@color/kids_light_tertiary</item>
+        <item name="colorOnTertiary">@color/kids_light_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/kids_light_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/kids_light_on_tertiary_container</item>
+        <item name="colorError">@color/kids_light_error</item>
+        <item name="colorOnError">@color/kids_light_on_error</item>
+        <item name="colorErrorContainer">@color/kids_light_error_container</item>
+        <item name="colorOnErrorContainer">@color/kids_light_on_error_container</item>
+        <item name="android:colorBackground">@color/kids_light_bg</item>
+        <item name="colorSurface">@color/kids_light_bg</item>
+        <item name="colorSurfaceContainerLow">@color/kids_light_surface_low</item>
+        <item name="colorSurfaceContainer">@color/kids_light_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/kids_light_surface_high</item>
+        <item name="colorOnSurface">@color/kids_light_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/kids_light_on_surface_variant</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/ShapeAppearance.KidsOS.Card</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+    </style>
+
+    <style name="Theme.KidsOS.Wallpaper" parent="Theme.KidsOS">
+        <item name="android:windowShowWallpaper">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

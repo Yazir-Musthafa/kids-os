@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Hand-drawn open storybook with sunny bookmark -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M9,12 C14,10 21,11.5 23.5,14.5 V37 C20.5,34.5 14,33.5 9,35 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M39,12 C34,10 27,11.5 24.5,14.5 V37 C27.5,34.5 34,33.5 39,35 Z" />
+    <path
+        android:fillColor="#FFF7B731"
+        android:pathData="M30,11.5 h5 v11 l-2.5,-2 l-2.5,2 z" />
+</vector>

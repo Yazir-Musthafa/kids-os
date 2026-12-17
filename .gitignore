@@ -1,0 +1,19 @@
+# Android & Gradle build outputs/caches
+.gradle/
+build/
+.kotlin/
+.cxx/
+local.properties
+*.iml
+.idea/
+
+# Logs & OS junk
+*.log
+build.log
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# Large AOSP image archives (if generated)
+dist/kidsos-images.zip

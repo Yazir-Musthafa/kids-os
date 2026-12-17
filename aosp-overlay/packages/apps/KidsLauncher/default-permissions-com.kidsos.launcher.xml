@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<exceptions>
+    <exception package="com.kidsos.launcher">
+        <permission name="android.permission.POST_NOTIFICATIONS" fixed="true" />
+        <permission name="android.permission.PACKAGE_USAGE_STATS" fixed="true" />
+    </exception>
+</exceptions>

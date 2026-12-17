@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kids Settings</string>
+    <string name="parent_zone_title">Parent Zone</string>
+    <string name="parent_zone_subtitle">PIN required for approved apps, time limits, and advanced AOSP settings</string>
+</resources>

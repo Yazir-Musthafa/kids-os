@@ -1,0 +1,92 @@
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+android_app {
+    name: "KidsLauncher",
+    srcs: ["src/main/java/**/*.kt"],
+    resource_dirs: ["src/main/res"],
+    asset_dirs: ["src/main/assets"],
+    manifest: "src/main/AndroidManifest.xml",
+
+    platform_apis: true,
+    certificate: "platform",
+    privileged: true,
+
+    overrides: [
+        "Launcher3",
+        "Launcher3QuickStep",
+        "Launcher3QuickStepGo",
+        "QuickStep",
+        "SearchLauncherQuickStep",
+        "Home",
+    ],
+
+    required: [
+        "privapp-permissions-com.kidsos.launcher.xml",
+        "default-permissions-com.kidsos.launcher.xml",
+    ],
+
+    static_libs: [
+        "androidx.core_core-ktx",
+        "androidx.appcompat_appcompat",
+        "androidx.recyclerview_recyclerview",
+        "androidx.viewpager2_viewpager2",
+        "androidx.dynamicanimation_dynamicanimation",
+        "androidx.lifecycle_lifecycle-viewmodel-ktx",
+        "androidx.lifecycle_lifecycle-livedata-ktx",
+        "androidx.activity_activity-ktx",
+        "com.google.android.material_material",
+        "kotlinx-coroutines-android",
+        "kotlinx-coroutines-core",
+    ],
+
+    optimize: {
+        enabled: false,
+    },
+
+    dex_preopt: {
+        enabled: true,
+    },
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-com.kidsos.launcher.xml",
+    src: "privapp-permissions-com.kidsos.launcher.xml",
+    sub_dir: "permissions",
+}
+
+prebuilt_etc {
+    name: "default-permissions-com.kidsos.launcher.xml",
+    src: "default-permissions-com.kidsos.launcher.xml",
+    sub_dir: "default-permissions",
+}
+
+java_test_host {
+    name: "KidsLauncherUnitTests",
+    srcs: [
+        "src/main/java/com/kidsos/launcher/domain/**/*.kt",
+        "src/main/java/com/kidsos/launcher/data/security/**/*.kt",
+        "src/test/java/**/*.kt",
+    ],
+    static_libs: [
+        "junit",
+    ],
+}
+
+android_test {
+    name: "KidsLauncherTests",
+    srcs: ["src/androidTest/java/**/*.kt"],
+    manifest: "src/androidTest/AndroidManifest.xml",
+    instrumentation_for: "KidsLauncher",
+    platform_apis: true,
+    certificate: "platform",
+    static_libs: [
+        "androidx.test.core",
+        "androidx.test.runner",
+        "androidx.test.rules",
+        "androidx.test.ext.junit",
+        "androidx.test.uiautomator_uiautomator",
+        "junit",
+    ],
+}
